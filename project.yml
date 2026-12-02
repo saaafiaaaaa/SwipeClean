@@ -1,0 +1,21 @@
+name: SwipeClean
+options:
+  bundleIdPrefix: com.personal.swipeclean
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    IPHONEOS_DEPLOYMENT_TARGET: '17.0'
+targets:
+  SwipeClean:
+    type: application
+    platform: iOS
+    sources:
+      - path: SwipeClean
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.personal.swipeclean.app
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: 'Necesitamos acceso completo para revisar y eliminar las fotos que selecciones.'
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        TARGETED_DEVICE_FAMILY: '1'
+        CODE_SIGNING_ALLOWED: NO
